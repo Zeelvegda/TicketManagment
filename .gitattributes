@@ -1,0 +1,7 @@
+# Force text files to LF in repo, CRLF on Windows
+*.cs text
+*.cshtml text
+*.js text
+*.css text
+*.json text
+*.html text
